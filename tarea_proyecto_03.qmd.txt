@@ -1,0 +1,116 @@
+---
+title: Uso frecuente y dependencia de la inteligencia artificial en actividades cotidianas
+subtitle: Tarea de Proyecto n.º 3 — Revisión de la literatura y propuesta metodológica
+author: Jiancarlos Carmona Sepúlveda
+date: 13 de octubre de 2026
+lang: es
+bibliography: Referencias.bib
+csl: apa-clacso.csl
+format:
+  docx:
+    reference-doc: Formato_TP3.docx
+  html:
+    toc: true
+    toc-title: "Índice"
+    css: uprrp-theme.css
+    number-sections: true
+---
+
+Número de estudiante: 801-23-5850  
+Concentración: Sociología  
+Curso: SOCI 4186
+
+# Revisión de la literatura
+
+## Uso cotidiano de la inteligencia artificial
+
+La inteligencia artificial generativa se ha integrado a actividades como buscar información, resumir textos, corregir escritos, estudiar y recibir ideas para resolver problemas. Estas herramientas pueden ahorrar tiempo, pero también generan preguntas sobre cuánto dependen las personas de sus respuestas. Para estudiar el tema, es importante distinguir entre usar una herramienta como apoyo y aceptar sus sugerencias sin evaluarlas o sentir que no se puede completar una tarea sin ella.
+
+La investigación sobre automatización ofrece un punto de partida. Parasuraman y Riley (1997) explican que las personas pueden usar sistemas automatizados de maneras apropiadas o inapropiadas. Aunque su trabajo se publicó antes de la expansión de la IA generativa, sigue siendo útil porque muestra que la presencia de una tecnología no determina por sí sola cómo se utiliza. También importan la tarea, la confianza y la manera en que las personas interpretan las capacidades del sistema.
+
+Esta idea evita asumir que toda persona que usa IA con frecuencia necesariamente depende de ella. Una persona puede utilizarla para ahorrar tiempo y aun así revisar la información y completar tareas por su cuenta. Otra puede usarla menos, pero confiar demasiado en sus respuestas en situaciones importantes. Por eso, la frecuencia de uso y la dependencia percibida deben tratarse como conceptos relacionados, pero no idénticos.
+
+## Dependencia, confianza y exceso de confianza
+
+Glikson y Woolley (2020) revisan estudios empíricos sobre la confianza en la inteligencia artificial y muestran que esta depende de factores relacionados con la tecnología, la situación y la persona usuaria. Esto sugiere que la confianza puede ayudar a explicar por qué algunas personas aceptan recomendaciones de IA y otras prefieren comprobarlas o rechazarlas.
+
+Sin embargo, confiar en una herramienta no siempre significa depender demasiado de ella. La confianza puede ser razonable cuando se utiliza para una tarea sencilla y se verifican sus respuestas. El problema aparece cuando una persona acepta una recomendación sin considerar otra información o deja de ejercer su propio juicio. Bauer y Ciechanowski (2024) estudian la confianza y la dependencia excesiva en sistemas de IA. Su trabajo permite plantear que la relación entre ambas debe examinarse y no darse por sentada. Para estudiar actividades cotidianas, conviene preguntar cuánto se utiliza la IA, si la persona comprueba sus respuestas y si se siente capaz de trabajar sin ella.
+
+La literatura sobre *automation bias* aporta otra perspectiva. Goddard, Roudsari y Wyatt (2012) revisan la tendencia a favorecer información ofrecida por sistemas automatizados, incluso cuando hay razones para cuestionarla. Aunque su revisión se concentra en sistemas de apoyo a decisiones en contextos sanitarios, ayuda a identificar un posible mecanismo de dependencia: las personas pueden dar demasiado peso a una recomendación automatizada y prestar menos atención a su propio conocimiento o a otras fuentes. Romeo y Conti (2026) sitúan el sesgo de automatización dentro de la colaboración entre personas y sistemas de IA. En conjunto, estas fuentes sugieren que la dependencia no debe medirse solamente por la cantidad de uso, sino también por las conductas de evaluación y verificación.
+
+## Medición de la dependencia y uso entre estudiantes
+
+Un reto importante es convertir la idea general de dependencia en indicadores que puedan estudiarse. Goh, Hartanto y Majeed (2025) presentan el desarrollo y la validación de una escala de dependencia de la inteligencia artificial generativa. Esta investigación es relevante porque trata la dependencia como un concepto que puede medirse mediante preguntas y dimensiones definidas. Su enfoque puede orientar la elaboración de un cuestionario, aunque cualquier adaptación de una escala debe revisarse cuidadosamente y no debe presentarse como validada si se modifica sin evaluación.
+
+Zhang et al. (2026) estudian la dependencia de IA generativa en tareas de programación entre estudiantes universitarios. Este enfoque resulta útil para pensar en una población estudiantil, pero la dependencia en programación no necesariamente es igual a la que aparece al escribir, estudiar, organizar el día o buscar información. Por eso, una investigación sobre actividades cotidianas debe incluir diferentes tipos de tareas y evitar generalizar resultados de un área específica a todos los usos de IA.
+
+Sallam (2023) revisa beneficios y preocupaciones relacionados con ChatGPT en educación, investigación y práctica de la salud. Aunque su enfoque principal es sanitario, ayuda a mostrar que estas herramientas se utilizan en contextos diversos y que sus beneficios conviven con preguntas sobre la confiabilidad de la información y el uso responsable. No sería correcto concluir que la IA es necesariamente perjudicial; lo importante es estudiar las condiciones bajo las cuales facilita las tareas y aquellas en que puede desplazar la evaluación independiente.
+
+## Patrones, debates y brecha de investigación
+
+En las fuentes revisadas aparecen tres patrones. Primero, el uso de tecnologías automatizadas depende del contexto y de la forma en que las personas interactúan con ellas. Segundo, la confianza es relevante, pero no equivale por sí sola a dependencia. Tercero, la dependencia excesiva puede manifestarse en conductas como aceptar recomendaciones sin verificarlas o sentirse incapaz de completar una tarea sin ayuda. Las fuentes difieren en sus contextos: algunas estudian sistemas automatizados en general, otras se concentran en la confianza, y otras examinan directamente la IA generativa o tareas específicas.
+
+Una brecha que surge de esta revisión es la necesidad de estudiar la relación entre la frecuencia de uso y la dependencia percibida en una variedad de actividades cotidianas, sin limitarse a una sola profesión o tarea. También conviene considerar la confianza y la verificación de respuestas, ya que pueden ayudar a explicar diferencias entre personas que usan la IA con frecuencia. Esta propuesta no pretende demostrar que el uso frecuente causa dependencia. Una encuesta realizada en un solo momento permitiría identificar asociaciones, pero no establecer con certeza qué variable aparece primero ni descartar todas las explicaciones alternativas.
+
+A partir de estos puntos, la investigación propone estudiar estudiantes universitarios y explorar si quienes informan usar IA con mayor frecuencia también reportan mayor dependencia en sus actividades diarias. Esta población es manejable para un proyecto de curso y tiene experiencias relevantes con herramientas digitales. Los resultados no se presentarían como representativos de todas las personas ni de todos los usuarios de IA, sino como evidencia exploratoria sobre el grupo estudiado.
+
+# Propuesta metodológica
+
+## Pregunta de investigación
+
+¿En qué medida se relaciona la frecuencia de uso de herramientas de inteligencia artificial generativa con la dependencia percibida para realizar actividades académicas y cotidianas entre estudiantes universitarios?
+
+La pregunta distingue la frecuencia de uso de la dependencia y permite incluir la confianza y la verificación de respuestas como aspectos complementarios. Es específica y puede estudiarse mediante una encuesta. Se enfoca en una asociación, no en afirmar que usar IA con frecuencia provoca dependencia.
+
+## Método de investigación
+
+Se propone un diseño cuantitativo, no experimental y correlacional, mediante una encuesta breve. Este método permite recoger respuestas comparables y examinar si dos variables cambian conjuntamente. La variable independiente será la frecuencia de uso de IA generativa; la variable dependiente será el nivel de dependencia percibida. La confianza en las respuestas y la frecuencia con que se verifican podrían utilizarse como variables adicionales exploratorias. Como los datos serían autorreportados y se recopilarían en un solo momento, el análisis no permitirá demostrar causalidad.
+
+## Unidad de análisis
+
+La unidad de análisis será cada estudiante universitario que complete voluntariamente la encuesta. La información analizada corresponderá a sus hábitos de uso, percepciones y prácticas al utilizar herramientas de IA generativa.
+
+## Población y muestreo
+
+La población objetivo propuesta son estudiantes universitarios adultos matriculados en una institución universitaria de Puerto Rico que hayan usado alguna herramienta de IA generativa durante los últimos tres meses. Se propone un muestreo no probabilístico por conveniencia, mediante una invitación voluntaria distribuida en espacios académicos autorizados o redes estudiantiles. Se buscará obtener aproximadamente entre 40 y 80 respuestas, si el acceso y el tiempo lo permiten. Este tamaño es una meta práctica para un proyecto de curso, no una garantía de representatividad estadística.
+
+La muestra puede tener sesgo de autoselección: quienes tengan más interés en la IA podrían estar más dispuestos a contestar. Para reducir este problema, la invitación describirá el estudio de forma neutral, no se reclutará únicamente en grupos dedicados a la tecnología y se indicará que tanto las experiencias positivas como las negativas son importantes. Debido al muestreo por conveniencia, los resultados no se generalizarán estadísticamente a toda la población universitaria.
+
+## Plan de recolección de datos
+
+Los datos se recogerán mediante un cuestionario en línea, solo después de recibir el visto bueno del profesor y completar la revisión institucional que corresponda. La encuesta no solicitará nombre, número de estudiante, correo electrónico ni otra información identificable. Antes de comenzar, las personas leerán una explicación breve del propósito del estudio, la participación voluntaria, el uso de los datos y su derecho a abandonar la encuesta sin penalidad.
+
+La frecuencia de uso se medirá preguntando con qué frecuencia la persona utiliza IA y para qué actividades. La dependencia percibida se explorará mediante afirmaciones sobre la dificultad de completar tareas sin IA, la tendencia a aceptar respuestas sin comprobarlas y la percepción de necesitar la herramienta para empezar o terminar una tarea. Se utilizarán opciones de respuesta consistentes, por ejemplo una escala de cinco puntos desde “totalmente en desacuerdo” hasta “totalmente de acuerdo”. Estas preguntas son indicadores propuestos para este proyecto y no se presentarán como una escala validada. Se revisará la claridad de las preguntas y se evitarán frases que sugieran que la IA es buena o mala.
+
+El análisis comenzará con frecuencias y porcentajes para describir las respuestas. Luego se compararán los niveles de dependencia reportada entre grupos de frecuencia de uso y, si la calidad y cantidad de datos lo permiten, se calculará una asociación estadística apropiada entre ambas medidas. Se estudiarán explicaciones alternativas como el tipo de actividad, la experiencia previa con herramientas digitales y la confianza en la IA. Los resultados se interpretarán como asociaciones. Una encuesta transversal no permite descartar que quienes ya sienten dificultad con ciertas tareas recurran más a la IA, ni otras variables que puedan influir en ambas medidas.
+
+## Consideraciones éticas
+
+El estudio seguirá los principios del Informe Belmont. El respeto por las personas se atenderá mediante consentimiento informado, participación voluntaria y la posibilidad de retirarse. La beneficencia se atenderá reduciendo los riesgos: no se recopilarán identificadores y los resultados se presentarán de forma agrupada. La justicia se atenderá ofreciendo la invitación de forma neutral y sin excluir arbitrariamente a personas que cumplan los criterios de participación.
+
+Como el proyecto propone recopilar información de personas, no se comenzará la encuesta hasta recibir autorización del profesor y confirmar si corresponde una revisión de CIPSHI u otra aprobación institucional. No se asumirá que el estudio está exento de revisión por ser una tarea académica. Los datos se guardarán de forma segura, se limitará su acceso y se eliminarán según las instrucciones del profesor y las normas aplicables.
+
+## Borrador del cuestionario
+
+Introducción para participantes: Esta encuesta busca conocer cómo la gente utilizan herramientas de inteligencia artificial generativa en actividades académicas y/o cotidianas. Puede dejar de contestar en cualquier momento. 
+
+1. ¿Con qué frecuencia utilizaste herramientas de IA generativa durante los últimos tres meses?
+   - Nunca; menos de una vez por semana; 1–2 días por semana; 3–5 días por semana; todos o casi todos los días.
+2. ¿Para cuáles actividades utilizas IA generativa? Puedes seleccionar más de una.
+   - Buscar información; estudiar o explicar conceptos; redactar o corregir textos; resumir lecturas; organizar tareas; trabajo; actividades personales; otra.
+3. Cuando utilizas IA generativa, ¿con qué frecuencia verificas la información que te ofrece?
+   - Nunca; rara vez; algunas veces; casi siempre; siempre.
+4. Indica tu nivel de acuerdo: “Me resulta difícil completar algunas tareas sin ayuda de una herramienta de IA”.
+   - Totalmente en desacuerdo; en desacuerdo; ni de acuerdo ni en desacuerdo; de acuerdo; totalmente de acuerdo.
+5. Indica tu nivel de acuerdo: “Antes de aceptar una respuesta de IA, suelo compararla con otras fuentes o con mi propio conocimiento”.
+   - Totalmente en desacuerdo; en desacuerdo; ni de acuerdo ni en desacuerdo; de acuerdo; totalmente de acuerdo.
+6. Indica tu nivel de acuerdo: “En ocasiones acepto respuestas de IA sin comprobar si son correctas”.
+   - Totalmente en desacuerdo; en desacuerdo; ni de acuerdo ni en desacuerdo; de acuerdo; totalmente de acuerdo.
+7. ¿Cuánta confianza tienes, en general, en la información que producen las herramientas de IA generativa?
+   - Ninguna; poca; moderada; mucha; muchísima.
+8. ¿Qué tan capaz te sientes de realizar tus actividades habituales sin utilizar IA generativa?
+   - Nada capaz; poco capaz; moderadamente capaz; muy capaz; totalmente capaz.
+9. ¿En qué tipo de tarea consideras que más te ayuda la IA?
+   - Respuesta abierta opcional.
+10. ¿Hay alguna preocupación que tengas sobre tu uso de IA generativa?
+    - Respuesta abierta opcional.

@@ -1,0 +1,112 @@
+
+```{r}
+#| label: setup
+#| message: false
+#| warning: false
+library(tidyverse)
+datos <- read_csv("datos_simulados_TP4.csv", show_col_types = FALSE)
+```
+
+## Estadísticas descriptivas
+
+La frecuencia promedio de uso en la base es 1.63 (DE = 1.26; mediana = 2.0). La dependencia percibida tiene una media de 2.33 (DE = 1.16; mediana = 2.0). La confia---
+title: "Uso de inteligencia artificial generativa y dependencia percibida en actividades cotidianas"
+subtitle: "Individual"
+author:
+  - name: "Jiancarlos Carmona Sepúlveda"
+    affiliations: "801-23-5850"
+date: today
+date-format: long
+lang: es
+format:
+  docx:
+    reference-doc: Formato_TP4.docx
+    number-sections: true
+  html:
+    toc: true
+    toc-title: "Índice"
+    theme: united
+    css: uprrp-theme.css
+    embed-resources: true
+    number-sections: true
+bibliography: Referencias.bib
+csl: apa-claclo.csl
+---
+
+**SOCI 4186 — Tarea de Proyecto de Investigación Nº4: Análisis exploratorio de datos**
+
+## Descripción de los datos
+
+Hubieron 15 personas que no usan IA, 12 que la usan rara vez, 18 ocasionalmente, 10 frecuentemente y 5 muy frecuentemente. La base contempla frecuencia de uso, dependencia percibida, verificación de respuestas, confianza para realizar tareas sin IA y actividad principal.
+
+La variable `frecuencia_IA` se codificó de 0 a 4: 0 = nunca, 1 = rara vez, 2 = ocasionalmente, 3 = frecuentemente y 4 = muy frecuentemente. La dependencia percibida y la confianza sin IA se miden en una escala de 1 a 5. Para personas que no utilizan IA, la verificación de respuestas se marca como no aplicable (NA).
+nza sin IA presenta media 3.80 (DE = 1.01; mediana = 4.0).
+
+```{r}
+#| label: estadisticas-descriptivas
+datos |> summarise(
+  n = n(),
+  media_frecuencia = mean(frecuencia_IA, na.rm = TRUE),
+  mediana_frecuencia = median(frecuencia_IA, na.rm = TRUE),
+  sd_frecuencia = sd(frecuencia_IA, na.rm = TRUE),
+  media_dependencia = mean(dependencia_percibida, na.rm = TRUE),
+  mediana_dependencia = median(dependencia_percibida, na.rm = TRUE),
+  sd_dependencia = sd(dependencia_percibida, na.rm = TRUE),
+  media_confianza = mean(confianza_sin_IA, na.rm = TRUE)
+)
+datos |> count(frecuencia_IA) |> mutate(porcentaje = n / sum(n) * 100)
+datos |> count(actividad_principal) |> mutate(porcentaje = n / sum(n) * 100)
+```
+
+De los 60 casos, 15 (25 %) no usan IA; 12 (20 %) la usan rara vez; 18 (30 %) ocasionalmente; 10 (16.7 %) frecuentemente; y 5 (8.3 %) muy frecuentemente. Así, la base incluye variación entre personas no usuarias y personas con diferentes niveles de uso.
+
+## Visualizaciones
+
+```{r}
+#| label: visualizaciones
+#| fig-cap: "Distribución simulada de frecuencia de uso de IA"
+ggplot(datos, aes(x = factor(frecuencia_IA))) +
+  geom_bar() +
+  scale_x_discrete(labels = c("0"="Nunca","1"="Rara vez","2"="Ocasional","3"="Frecuente","4"="Muy frecuente")) +
+  labs(x = "Frecuencia de uso", y = "Conteo") +
+  theme_minimal()
+```
+
+La gráfica permite visualizar la distribución de las cinco categorías. La categoría ocasional es la más numerosa en el conjunto y también se observa un grupo importante de no usuarios.
+
+```{r}
+#| label: grafica-relacion
+#| fig-cap: "Relación simulada entre frecuencia de uso y dependencia percibida"
+ggplot(datos, aes(x = frecuencia_IA, y = dependencia_percibida)) +
+  geom_jitter(width = .12, height = .12) +
+  geom_smooth(method = "lm", se = FALSE) +
+  scale_x_continuous(breaks = 0:4, labels = c("Nunca","Rara vez","Ocasional","Frecuente","Muy frecuente")) +
+  labs(x = "Frecuencia de uso", y = "Dependencia percibida (1–5)") +
+  theme_minimal()
+```
+
+La correlación de Pearson calculada para esta base artificial es r = 0.81, con una asociación positiva.
+
+## Relaciones entre variables
+
+```{r}
+#| label: relaciones
+cor(datos$frecuencia_IA, datos$dependencia_percibida, use = "complete.obs")
+```
+
+## Valores atípicos y datos faltantes
+
+```{r}
+#| label: valores-atipicos
+datos |> summarise(across(everything(), ~sum(is.na(.x))))
+```
+
+La variable de verificación presenta 17 valores NA: 15 corresponden a personas que no usan IA, para quienes la pregunta no aplica, y 2 se incluyeron como faltantes entre usuarios. También se observa un valor faltante en confianza sin IA. No se imputaron los valores. Los rangos válidos de las escalas son 0–4 para frecuencia y 1–5 para las otras variables ordinales.
+
+## Resumen y conclusiones iniciales
+
+El conjunto contiene distintos patrones de uso, incluyendo un 25 % de no usuarios. En estos datos, la frecuencia de uso se relaciona positivamente con dependencia percibida.
+
+## Metodología
+
+Se emplea R y el paquete `tidyverse` para importar, resumir y visualizar la base CSV. Se calcularon frecuencias, proporciones, medias, medianas, desviaciones estándar y una correlación exploratoria.

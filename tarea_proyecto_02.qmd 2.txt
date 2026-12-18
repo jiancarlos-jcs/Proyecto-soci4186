@@ -1,0 +1,71 @@
+---
+title: "SOCI 4186-00"
+subtitle: "Tareas de Proyecto de Investigación — №2  \nBibliografía anotada"
+author: Jiancarlos Carmona Sepúlveda  801-23-5850
+date: today
+date-format: long
+lang: es
+format:
+  html:
+    toc: true
+    toc-title: "Índice"
+    theme: united
+    css: uprrp-theme.css
+    embed-resources: true
+    number-sections: true
+    linkcolor: blue
+    citecolor: red
+    urlcolor: purple
+bibliography: Referencias.bib
+csl: apa-clacso.csl
+---
+
+# Bibliografía anotada
+
+## Goh, Hartanto y Majeed (2025)
+
+**Referencia:** Goh, A. Y. H., Hartanto, A., & Majeed, N. M. (2025). Generative artificial intelligence dependency: Scale development, validation, and its motivational, behavioral, and psychological correlates. *Computers in Human Behavior Reports, 20*, 100845. https://doi.org/10.1016/j.chbr.2025.100845
+
+Esta fuente es importante para mi investigación porque estudia directamente el concepto de dependencia hacia la inteligencia artificial generativa. Los autores desarrollan una escala para medir diferencias individuales en la dependencia de estos sistemas. La fuente puede ayudarme a definir y medir la variable de dependencia en mi investigación y muestra cómo este concepto puede estudiarse cuantitativamente mediante indicadores específicos.
+
+## Zhang, Yang, Zhang y Qiu (2026)
+
+**Referencia:** Zhang, H., Yang, Y., Zhang, Y., & Qiu, B. (2026). Generative AI dependency on programming among university students: A scale development and validation study. *BMC Psychology, 14*, 1245. https://doi.org/10.1186/s40359-026-05011-5
+
+Este estudio analiza la dependencia de la inteligencia artificial generativa entre estudiantes universitarios, específicamente en tareas relacionadas con la programación. Muestra cómo la dependencia puede estudiarse dentro de una población universitaria y mediante una escala cuantitativa. Aunque mi investigación no estaría limitada a la programación, puede servir como referencia para pensar cómo medir la frecuencia y el nivel de dependencia hacia herramientas de IA.
+
+## Pearson et al. (2026)
+
+**Referencia:** Pearson, J., Dror, I. E., Jayes, E., Whordley, G.-R., Mason, G., & Nightingale, S. (2026). Examining human reliance on artificial intelligence in decision making. *Scientific Reports, 16*, 5345. https://doi.org/10.1038/s41598-026-34983-y
+
+Esta investigación estudia la manera en que las personas dependen de las recomendaciones de inteligencia artificial al tomar decisiones. Es útil porque conecta las actitudes hacia la IA con la forma en que las personas utilizan sus recomendaciones. También ayuda a considerar que la dependencia puede estar relacionada con la confianza que una persona tiene en estos sistemas.
+
+## Romeo y Conti (2026)
+
+**Referencia:** Romeo, G., & Conti, D. (2026). Exploring automation bias in human–AI collaboration: A review and implications for explainable AI. *AI & Society, 41*, 259–278. https://doi.org/10.1007/s00146-025-02422-7
+
+Esta revisión estudia el llamado automation bias, entendido como la tendencia a depender demasiado de recomendaciones automatizadas. La fuente es importante porque permite conectar el concepto de dependencia con investigaciones anteriores sobre automatización. También ayuda a considerar factores como la confianza, la experiencia y la capacidad de evaluar críticamente las respuestas de la IA.
+
+## Goddard, Roudsari y Wyatt (2012)
+
+**Referencia:** Goddard, K., Roudsari, A., & Wyatt, J. C. (2012). Automation bias: A systematic review of frequency, effect mediators, and mitigators. *Journal of the American Medical Informatics Association, 19*(1), 121–127. https://doi.org/10.1136/amiajnl-2011-000089
+
+Esta revisión estudia el concepto de automation bias antes del desarrollo reciente de herramientas de IA generativa. Muestra que la tendencia humana a confiar demasiado en sistemas automatizados no comenzó con ChatGPT. La fuente puede ayudarme a diferenciar entre utilizar una herramienta como apoyo y depender demasiado de sus recomendaciones.
+
+## Glikson y Woolley (2020)
+
+**Referencia:** Glikson, E., & Woolley, A. W. (2020). Human trust in artificial intelligence: Review of empirical research. *Academy of Management Annals, 14*(2), 627–660. https://doi.org/10.5465/annals.2018.0057
+
+Esta revisión se enfoca en la confianza humana hacia la inteligencia artificial. Es relevante porque la confianza puede ser un factor relacionado con la dependencia. Una persona que confía mucho en un sistema puede estar más dispuesta a utilizar sus recomendaciones.
+
+## Bauer y Ciechanowski (2024)
+
+**Referencia:** Bauer, M., & Ciechanowski, K. (2024). Trust and reliance on AI: An experimental study on the extent and costs of overreliance on AI. *Computers in Human Behavior, 153*, 108352. https://doi.org/10.1016/j.chb.2024.108352
+
+Este estudio experimental analiza la relación entre confianza y dependencia de recomendaciones generadas por IA. Proporciona evidencia sobre cómo la confianza puede relacionarse con la sobredependencia de la IA. También permite considerar situaciones en las que una persona puede seguir una recomendación de IA sin evaluarla suficientemente.
+
+## Sallam (2023)
+
+**Referencia:** Sallam, M. (2023). ChatGPT utility in healthcare education, research, and practice: Systematic review on the promising perspectives and valid concerns. *Healthcare, 11*(6), 887. https://doi.org/10.3390/healthcare11060887
+
+Esta revisión analiza los usos y preocupaciones relacionados con ChatGPT en educación, investigación y práctica profesional. Aunque su enfoque principal es el área de la salud, puede contextualizar distintos usos de una herramienta de IA generativa y las preocupaciones relacionadas con confiar demasiado en sus respuestas. Puede servir para explicar por qué las personas recurren a herramientas como ChatGPT para obtener información y completar tareas.

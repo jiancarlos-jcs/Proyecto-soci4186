@@ -1,0 +1,39 @@
+---
+title: "SOCI 4186-002"
+subtitle: "Tareas de Proyecto de Investigación — №1  \nPregunta inicial de investigación"
+author: Jiancarlos D. Carmona Sepulveda 801235850
+date: today
+date-format: long
+lang: es
+format:
+  html:
+    toc: true
+    toc-title: "Índice"
+    theme: united
+    css: uprrp-theme.css
+    embed-resources: true
+    number-sections: true
+    linkcolor: blue
+    citecolor: red
+    urlcolor: purple
+bibliography: Referencias.bib
+csl: apa-clacso.csl
+---
+
+# Tema y pregunta
+
+Mi tema de investigación es la dependencia de las personas en la inteligencia artificial (IA) para realizar actividades cotidianas. Me interesa explorar cómo las personas utilizan herramientas de IA para buscar información, redactar o corregir textos, organizar tareas y resolver dudas. Estas herramientas pueden facilitar muchas actividades, pero también es importante conocer si su uso frecuente hace que las personas dependan de ellas para completar tareas que antes realizaban por su cuenta.
+
+La pregunta inicial que guiará mi investigación es: ¿Cómo se relaciona la frecuencia de uso de la inteligencia artificial con el nivel de dependencia que las personas reportan en sus actividades cotidianas?
+
+# Justificación
+
+Quiero explorar este tema porque la inteligencia artificial se ha integrado cada vez más en actividades comunes, tanto en los estudios como en el trabajo y la vida diaria. Muchas personas recurren a estas herramientas para obtener respuestas rápidas, generar ideas, resumir información o recibir ayuda con tareas. Cada dia hay mas y mas gente que recurre a ella para resolver problemas simples, posiblemente dependiendo de esta.
+
+El tema merece un análisis académico cuantitativo porque permite estudiar patrones de uso y comparar las respuestas de distintas personas de manera sistemática. Por ejemplo, se podría recopilar información mediante una encuesta que pregunte con qué frecuencia las personas utilizan IA, para qué tareas la utilizan y cuánto sienten que dependen de ella. La frecuencia de uso podría funcionar como una variable independiente, mientras que el nivel de dependencia reportado podría considerarse una variable dependiente. También se podrían incluir preguntas sobre la confianza en las respuestas de la IA y la percepción de poder completar una tarea sin ayuda.
+
+Un estudio cuantitativo permitiría identificar si existe una relación entre el uso frecuente y una mayor dependencia percibida. No se asumiría de antemano que utilizar IA causa dependencia, ya que una encuesta correlacional puede mostrar una asociación, pero no demostrar por sí sola una relación causal. La investigación podría aportar información sobre las prácticas cotidianas de uso de IA y ayudar a comprender cómo las personas incorporan estas herramientas a sus rutinas.
+
+# Referencia
+
+Klingbeil, A., Grutzner, C., & Schreck, P. (2024). Trust and reliance on AI-An experimental study on the extent and costs of overreliance on AI. Computers in Human Behavior, 160, 108352. https://doi.org/j.chb.2024.108352 

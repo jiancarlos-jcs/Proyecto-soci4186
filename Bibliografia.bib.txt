@@ -1,0 +1,46 @@
+@article{parasuraman1997use,
+ author={Parasuraman, Raja and Riley, Victor},
+ title={Humans and Automation: Use, Misuse, Disuse, Abuse},
+ journal={Human Factors}, year={1997}, volume={39}, number={2}, pages={230--253},
+ doi={10.1518/001872097778543886}
+}
+@article{glikson2020trust,
+ author={Glikson, Ella and Woolley, Anita Williams},
+ title={Human Trust in Artificial Intelligence: Review of Empirical Research},
+ journal={Academy of Management Annals}, year={2020}, volume={14}, number={2}, pages={627--660},
+ doi={10.5465/annals.2018.0057}
+}
+@article{goddard2012automation,
+ author={Goddard, Kate and Roudsari, A. and Wyatt, Jeremy C.},
+ title={Automation Bias: A Systematic Review of Frequency, Effect Mediators, and Mitigators},
+ journal={Journal of the American Medical Informatics Association}, year={2012}, volume={19}, number={1}, pages={121--127},
+ doi={10.1136/amiajnl-2011-000089}
+}
+@article{sallam2023chatgpt,
+ author={Sallam, Malik}, title={ChatGPT Utility in Healthcare Education, Research, and Practice: Systematic Review on the Promising Perspectives and Valid Concerns},
+ journal={Healthcare}, year={2023}, volume={11}, number={6}, pages={887}, doi={10.3390/healthcare11060887}
+}
+@article{goh2025dependency,
+ author={Goh, A. Y. H. and Hartanto, A. and Majeed, N. M.},
+ title={Generative Artificial Intelligence Dependency: Scale Development, Validation, and Its Motivational, Behavioral, and Psychological Correlates},
+ journal={Computers in Human Behavior Reports}, year={2025}, volume={20}, pages={100845},
+ doi={10.1016/j.chbr.2025.100845}
+}
+@article{zhang2026dependency,
+ author={Zhang, H. and Yang, Y. and Zhang, Y. and Qiu, B.},
+ title={Generative AI Dependency on Programming among University Students: A Scale Development and Validation Study},
+ journal={BMC Psychology}, year={2026}, volume={14}, pages={1245},
+ doi={10.1186/s40359-026-05011-5}
+}
+@article{bauer2024trust,
+ author={Bauer, M. and Ciechanowski, K.},
+ title={Trust and Reliance on AI: An Experimental Study on the Extent and Costs of Overreliance on AI},
+ journal={Computers in Human Behavior}, year={2024}, volume={153}, pages={108352},
+ doi={10.1016/j.chb.2024.108352}
+}
+@article{romeo2026automation,
+ author={Romeo, G. and Conti, D.},
+ title={Exploring Automation Bias in Human--AI Collaboration: A Review and Implications for Explainable AI},
+ journal={AI & Society}, year={2026}, volume={41}, pages={259--278},
+ doi={10.1007/s00146-025-02422-7}
+}

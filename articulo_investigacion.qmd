@@ -1,0 +1,223 @@
+---
+title: "Uso de inteligencia artificial generativa y dependencia percibida entre estudiantes universitarios"
+subtitle: "SOCI 4186 — Artículo final de investigación"
+author:
+  - name: "Jiancarlos Carmona Sepúlveda"
+    affiliation: "Departamento de Sociología y Antropología, Facultad de Ciencias Sociales, Universidad de Puerto Rico - Río Piedras"
+date: "14 de diciembre de 2026"
+lang: es
+abstract: |
+  Este artículo examina la relación entre la frecuencia de uso de herramientas de inteligencia artificial generativa y la dependencia percibida para realizar actividades académicas y cotidianas. La pregunta de investigación es: ¿en qué medida se relaciona la frecuencia de uso de estas herramientas con la dependencia percibida entre estudiantes universitarios? El marco teórico reúne aportaciones sobre el uso de sistemas automatizados, la confianza en la inteligencia artificial y el sesgo de automatización. Se presenta un análisis cuantitativo, no experimental y correlacional de una base de 60 casos. Se calcularon estadísticas descriptivas y la correlación entre frecuencia de uso y dependencia percibida. En esta base, ambas variables muestran una asociación positiva fuerte (r = 0.81). El ejercicio permite mostrar cómo se puede estudiar la relación entre uso, confianza y autonomía.
+keywords: [inteligencia artificial generativa, dependencia percibida, estudiantes universitarios, automatización, confianza]
+link-citations: true
+format:
+  html:
+    toc: true
+    toc-title: "Índice"
+    toc-depth: 3
+    theme: united
+    css: uprrp-theme.css
+    embed-resources: true
+    number-sections: true
+    code-fold: true
+    linkcolor: "#e70033"
+    citecolor: "#e70033"
+    urlcolor: "#e70033"
+  pdf:
+    pdf-engine: pdflatex
+    documentclass: article
+    fontsize: 11pt
+    geometry:
+      - top=1in
+      - right=1in
+      - left=1in
+      - bottom=1in
+    linestretch: 1.3
+    colorlinks: true
+    number-sections: true
+    linkcolor: uprrp
+    citecolor: uprrp
+    urlcolor: uprrp
+    include-in-header:
+      text: |
+        \usepackage[T1]{fontenc}
+        \usepackage[utf8]{inputenc}
+        \usepackage[sfdefault]{FiraSans}
+        \usepackage{booktabs}
+        \usepackage{microtype}
+        \usepackage{xcolor}
+        \definecolor{uprrp}{HTML}{E70033}
+        \usepackage{sectsty}
+        \allsectionsfont{\color{uprrp}}
+        \usepackage{varioref}
+        \AtBeginDocument{\let\oldref\ref\renewcommand{\ref}[1]{\oldref{#1} \vpageref{#1}}}
+        \usepackage[most]{tcolorbox}
+        \renewenvironment{abstract}{%
+          \par\medskip\begin{tcolorbox}[breakable,colback=uprrp!4,colframe=uprrp,%
+            coltitle=white,title=Resumen,fonttitle=\bfseries,boxrule=0.8pt,arc=2pt,%
+            left=6pt,right=6pt,top=6pt,bottom=6pt]}%
+          {\end{tcolorbox}\medskip}
+        \AtBeginDocument{\renewcommand{\tablename}{Tabla}}
+bibliography: Referencias.bib
+csl: apa-clacso.csl
+---
+
+::: {.content-visible when-format="pdf"}
+**Palabras clave:** inteligencia artificial generativa, dependencia percibida, estudiantes universitarios, automatización, confianza
+:::
+
+# Introducción
+
+La inteligencia artificial generativa se ha incorporado a muchas actividades que forman parte de la vida diaria. Actualmente, estas herramientas pueden utilizarse para buscar información, aclarar dudas, resumir lecturas, estudiar, redactar textos, corregir escritos y organizar tareas. Su uso puede facilitar estas actividades y ahorrar tiempo. Sin embargo, también plantea preguntas sobre la relación que las personas desarrollan con la tecnología y sobre el grado en que sienten que necesitan recurrir a ella para completar sus responsabilidades.
+
+Este tema es importante porque permite observar cómo una tecnología se integra a las prácticas cotidianas y cómo puede relacionarse con la confianza, la autonomía y la toma de decisiones. Usar una herramienta con frecuencia no significa necesariamente depender de ella. Una persona puede utilizar inteligencia artificial todos los días y, aun así, revisar sus respuestas y realizar tareas por cuenta propia. Por otro lado, una persona puede recurrir a ella con menos frecuencia, pero confiar demasiado en sus recomendaciones o sentir dificultad para trabajar sin su ayuda.
+
+La investigación sobre automatización y confianza ofrece algunas ideas para comprender esta relación. Parasuraman y Riley (1997) explican que las personas pueden utilizar los sistemas automatizados de maneras apropiadas o inapropiadas. Glikson y Woolley (2020) muestran que la confianza en la inteligencia artificial depende de la tecnología, la situación y la persona usuaria. Además, el concepto de sesgo de automatización ayuda a entender por qué algunas personas pueden dar demasiado peso a una recomendación automatizada y no comprobarla suficientemente (Goddard et al., 2012).
+
+A partir de estas ideas, este trabajo estudia la siguiente pregunta: ¿En qué medida se relaciona la frecuencia de uso de herramientas de IA generativa con la dependencia percibida para realizar actividades académicas y cotidianas entre estudiantes universitarios? El objetivo general es explorar la relación entre ambas variables. También se consideran la confianza en la capacidad de realizar tareas sin IA y la verificación de las respuestas. El artículo presenta primero el marco teórico, luego explica la metodología y el análisis exploratorio, y finalmente discute los resultados
+
+# Marco teórico
+
+## Uso de sistemas automatizados
+
+El uso de la inteligencia artificial puede entenderse a partir de investigaciones anteriores sobre sistemas automatizados. Parasuraman y Riley (1997) explican que las personas pueden utilizar la automatización de forma apropiada, utilizarla de manera excesiva, dejar de utilizarla o rechazarla. Su trabajo permite reconocer que la presencia de una tecnología no determina por sí sola sus efectos. También importa el tipo de tarea, la confianza que se deposita en el sistema y la manera en que se evalúan sus resultados.
+
+Esta perspectiva es útil para el estudio porque permite separar dos conceptos que pueden estar relacionados, pero que no significan lo mismo: la frecuencia de uso y la dependencia percibida. Una persona puede usar una herramienta con frecuencia porque le resulta práctica, sin sentir que la necesita para completar sus actividades. Por eso, medir solamente cuántas veces se utiliza la IA no sería suficiente para conocer la relación que las personas tienen con ella.
+
+## Confianza y dependencia hacia la inteligencia artificial
+
+La confianza es otro elemento importante. Glikson y Woolley (2020) revisan investigaciones sobre la confianza humana hacia la inteligencia artificial y explican que esta puede depender de las características del sistema, de la situación y de la persona usuaria. La confianza puede facilitar que una persona acepte una recomendación o utilice una herramienta para resolver una tarea. Sin embargo, confiar en la IA no significa necesariamente depender de ella. La persona puede confiar en una respuesta y, al mismo tiempo, reconocer que debe comprobarla.
+
+Los estudios más recientes han comenzado a examinar directamente la dependencia hacia la IA generativa. Goh et al. (2025) desarrollan y validan una escala para estudiar diferencias individuales en la dependencia hacia estas herramientas. Este trabajo resulta importante porque muestra que la dependencia puede definirse y medirse mediante indicadores concretos. Por su parte, Zhang et al. (2026) estudian la dependencia de IA generativa en tareas de programación entre estudiantes universitarios. Aunque su investigación se concentra en una actividad específica, sirve como referencia para considerar la dependencia dentro de una población estudiantil.
+
+## Sesgo de automatización y evaluación de respuestas
+
+El concepto de automation bias o sesgo de automatización permite estudiar otra posible dimensión de la dependencia. Goddard et al. (2012) explican que las personas pueden dar preferencia a la información que ofrecen los sistemas automatizados, incluso cuando existen razones para cuestionarla. Aunque su revisión se concentra en sistemas de apoyo a decisiones en contextos de salud, su planteamiento ayuda a entender por qué es importante estudiar si las personas verifican las respuestas que reciben.
+
+Bauer y Ciechanowski (2024) examinan la confianza y la dependencia excesiva en recomendaciones de inteligencia artificial. Sus aportaciones permiten considerar que la relación con estas herramientas no depende solamente de cuánto se utilizan, sino también de cómo se evalúan sus recomendaciones. En el contexto de este proyecto, la verificación de respuestas funciona como un indicador complementario para observar si las personas mantienen una actitud crítica frente a la información generada por IA.
+
+## Síntesis teórica e hipótesis
+
+La literatura revisada permite entender la dependencia percibida como algo distinto del uso frecuente. La frecuencia indica cuánto se utiliza una herramienta, mientras que la dependencia se relaciona con sentir que se necesita esa herramienta o que resulta difícil completar una actividad sin ella. La confianza y la verificación de respuestas también son importantes porque pueden ayudar a comprender cómo las personas utilizan la IA.
+
+A partir de este marco, se plantea la siguiente hipótesis exploratoria: a mayor frecuencia de uso de herramientas de IA generativa, mayor será el nivel de dependencia percibida. Esta hipótesis propone una relación entre variables, pero no afirma que utilizar IA con frecuencia cause dependencia. También se espera que la confianza y las prácticas de verificación aporten información adicional para comprender la relación entre las personas y estas herramientas.
+
+# Metodología
+
+## Diseño y unidad de análisis
+
+La propuesta de investigación utiliza un enfoque cuantitativo, no experimental y correlacional. Este diseño permite observar si existe una relación entre la frecuencia de uso de IA generativa y la dependencia percibida, sin manipular las variables. La unidad de análisis propuesta es el estudiante universitario adulto. El plan original contempla un muestreo no probabilístico por conveniencia y un cuestionario anónimo con preguntas cerradas y escalas de cinco puntos.
+
+## Datos y operacionalización
+
+La base contiene 60 registros y seis variables: identificador del caso, frecuencia de uso de IA, dependencia percibida, verificación de respuestas, confianza para realizar actividades sin IA y actividad principal para la que se utiliza la herramienta. Las variables de frecuencia, dependencia, confianza y verificación están representadas mediante valores numéricos de escala. La variable de actividad principal agrupa los usos en categorías como actividades académicas, trabajo, organización personal, información y no utilización de IA.
+
+La frecuencia de uso se considera la variable explicativa y la dependencia percibida, la variable de resultado. La confianza sin IA y la verificación de respuestas se examinan como variables complementarias. Los valores vacíos en la variable de verificación corresponden a casos en los que no se registró una respuesta para ese indicador; por eso, el número válido para ese cálculo es menor que el total de registros.
+
+| Variable | Función en el análisis | Indicador |
+|---|---|---|
+| Frecuencia de uso | Explicativa | Escala numérica de 0 a 4 |
+| Dependencia percibida | Resultado | Escala numérica de 1 a 5 |
+| Verificación de respuestas | Complementaria | Escala numérica de 1 a 5 |
+| Confianza sin IA | Complementaria | Escala numérica de 1 a 5 |
+| Actividad principal | Descriptiva | Categoría de uso |
+
+## Estrategia de análisis
+
+El análisis se realizó mediante estadísticas descriptivas y una correlación de Pearson entre frecuencia de uso y dependencia percibida. También se calculó la correlación de Spearman como comprobación complementaria, ya que las variables proceden de escalas ordenadas. Se describieron las categorías de actividad principal y se calcularon medidas de tendencia central para las variables principales. 
+
+```{r}
+#| label: setup
+#| message: false
+#| warning: false
+
+datos <- read.csv("datos_simulados_TP4.csv", stringsAsFactors = FALSE)
+
+# Revisar cantidad de casos y variables
+nrow(datos)
+names(datos)
+
+# Estadísticas descriptivas
+summary(datos[, c("frecuencia_IA", "dependencia_percibida",
+                  "confianza_sin_IA", "verifica_respuestas")])
+
+# Correlaciones
+cor_pearson <- cor(datos$frecuencia_IA,
+                   datos$dependencia_percibida,
+                   use = "complete.obs",
+                   method = "pearson")
+
+cor_spearman <- cor(datos$frecuencia_IA,
+                    datos$dependencia_percibida,
+                    use = "complete.obs",
+                    method = "spearman")
+
+cor_pearson
+cor_spearman
+```
+
+# Resultados
+
+## Descripción de los casos
+
+La frecuencia de uso presenta una media de 1.63 y una mediana de 2.00 en una escala de 0 a 4. La dependencia percibida presenta una media de 2.33 y una mediana de 2.00 en una escala de 1 a 5. En cuanto a la confianza para realizar actividades sin IA, se registraron 59 respuestas válidas, con una media de 3.80 y una mediana de 4.00. Para la verificación de respuestas se registraron 43 valores válidos, con una media de 3.47 y una mediana de 3.00.
+
+La categoría más frecuente de actividad principal fue la académica, con 22 casos (36.7%). Le siguieron trabajo, con 15 casos (25.0%); no utilización de IA, con 15 casos (25.0%); organización personal, con 6 casos (10.0%); e información o consultas, con 2 casos (3.3%). Estos porcentajes describen únicamente la distribución de la base de práctica.
+
+```{r}
+#| label: fig-actividades
+#| fig-cap: "Distribución de los casos por actividad principal."
+#| fig-width: 7
+#| fig-height: 4.5
+#| message: false
+#| warning: false
+
+if (!requireNamespace("ggplot2", quietly = TRUE)) {
+  stop("Instala ggplot2 con install.packages('ggplot2') antes de renderizar.")
+}
+library(ggplot2)
+
+actividad <- as.data.frame(table(datos$actividad_principal))
+names(actividad) <- c("actividad", "casos")
+
+ggplot(actividad, aes(x = reorder(actividad, casos), y = casos)) +
+  geom_col(fill = "#e70033") +
+  coord_flip() +
+  labs(x = NULL, y = "Número de casos") +
+  theme_minimal(base_size = 11)
+```
+
+## Relación entre frecuencia de uso y dependencia percibida
+
+La correlación de Pearson entre frecuencia de uso y dependencia percibida fue de aproximadamente 0.81, lo que representa una asociación positiva fuerte dentro de esta base. La correlación de Spearman fue también positiva y cercana a 0.81. En términos descriptivos, los casos con valores más altos de frecuencia de uso tendieron a presentar valores más altos de dependencia percibida.
+
+Este resultado es consistente con la hipótesis exploratoria planteada, pero debe interpretarse con cuidado. La relación se observa en una base creada para practicar el análisis y no demuestra que exista la misma asociación entre estudiantes universitarios reales. Tampoco permite establecer una relación causal.
+
+```{r}
+#| label: fig-relacion
+#| fig-cap: "Relación entre frecuencia de uso de IA y dependencia percibida."
+#| fig-width: 7
+#| fig-height: 4.5
+#| message: false
+#| warning: false
+
+ggplot(datos, aes(x = frecuencia_IA, y = dependencia_percibida)) +
+  geom_jitter(width = 0.08, height = 0.08, alpha = 0.65,
+              color = "#e70033", size = 2) +
+  geom_smooth(method = "lm", se = TRUE, color = "#261c02") +
+  scale_x_continuous(breaks = 0:4) +
+  scale_y_continuous(breaks = 1:5, limits = c(1, 5)) +
+  labs(x = "Frecuencia de uso de IA",
+       y = "Dependencia percibida") +
+  theme_minimal(base_size = 11)
+```
+
+# Discusión
+
+El análisis exploratorio muestra una relación positiva entre la frecuencia de uso de IA y la dependencia percibida. Este patrón coincide con la hipótesis del proyecto y con la idea de que el uso frecuente puede estar relacionado con una mayor sensación de necesitar estas herramientas. Sin embargo, la frecuencia no debe interpretarse como una medida completa de dependencia. Como plantean Parasuraman y Riley (1997), el uso de sistemas automatizados puede variar según la tarea y la manera en que las personas interactúan con ellos.
+
+La literatura también ayuda a explicar por qué es importante considerar otros aspectos. Glikson y Woolley (2020) distinguen la confianza como un elemento relevante en la relación entre personas e inteligencia artificial. Por su parte, Goddard et al. (2012) muestran que el sesgo de automatización puede llevar a aceptar recomendaciones sin evaluarlas suficientemente. Por eso, incluir preguntas sobre la verificación de respuestas y la capacidad de realizar actividades sin IA puede ofrecer una visión más completa que medir únicamente la frecuencia de uso.
+
+# Conclusion
+
+La inteligencia artificial se ha convertido en una herramienta importante dentro de las actividades académicas y cotidianas de los estudiantes universitarios. Su uso puede facilitar la búsqueda de información, la organización de tareas y la comprensión de diferentes temas. Sin embargo, también es importante reconocer que depender demasiado de estas herramientas puede afectar la autonomía y la capacidad de resolver problemas por cuenta propia. Este tema demuestra cómo la tecnología influye en nuestros hábitos, nuestras decisiones y la manera en que adquirimos conocimiento. Por eso, no se trata de dejar de utilizar la inteligencia artificial, sino de aprender a utilizarla de forma responsable, sin permitir que sustituya nuestro propio pensamiento crítico. La inteligencia artificial debe ser un recurso que complemente nuestras capacidades y no una herramienta sin la cual sintamos que no podemos realizar nuestras actividades.
